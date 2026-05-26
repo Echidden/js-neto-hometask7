@@ -1,0 +1,10 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
